@@ -1,0 +1,10 @@
+schema_version = "1.0.0"
+id = "dynamics_popup"
+version = "1.8.5"
+name = "Dynamics PopUp"
+tagline = "Pop rigid-body copies into a floating cluster"
+maintainer = "Dynamics PopUp contributors"
+type = "add-on"
+tags = ["Animation", "Physics"]
+blender_version_min = "4.2.0"
+license = ["SPDX:GPL-3.0-or-later"]
